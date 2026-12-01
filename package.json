@@ -1,0 +1,22 @@
+{
+  "name": "rag-pipeline",
+  "version": "1.0.0",
+  "description": "This rag-pipeline",
+  "keywords": [
+    "javascript"
+  ],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.18.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
